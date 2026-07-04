@@ -1,0 +1,52 @@
+table, th, td{
+border: 2px solid black;
+border-collapse: collapse;
+padding: 6px;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 15px;
+color: rgb(255, 255, 255);
+}
+body{
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #dadada;
+display: flex;
+justify-content: center;
+padding: 120px 60px;
+color: rgb(0, 0, 0);
+}
+td {
+background-color: rgb(69, 8, 92);
+}
+tr {
+background-color: rgb(132, 61, 190)
+}
+.titulo {
+font-size: 24px;
+font-family: Arial, Helvetica, sans-serif;
+background: -webkit-linear-gradient(180deg,rgba(170, 43, 255, 1) 0%, rgb(105, 26, 158) 50%, rgba(170, 43, 255, 1) 100%);
+}
+.subtitulo {
+font-size: 17px;
+font-family: Arial, Helvetica, sans-serif;
+background-color: rgb(128, 34, 190); 
+text-align: right;
+}
+.data {
+margin: auto;
+}
+.cronograma {
+color:  rgb(1, 41, 39); 
+text-align: center;
+box-shadow: 0px 0px 10px rgb(57, 57, 57)
+}
+.dias {
+background-color: rgb(69, 8, 92);
+}
+
+.lazer {
+background-color: rgb(196, 143, 240)
+}
+.estudo {
+background-color: rgb(162, 114, 201)
+}
